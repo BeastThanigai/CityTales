@@ -1,0 +1,44 @@
+//register
+
+{
+  "name": "Beast",
+  "email": "beast@example.com",
+  "password": "Test1234",
+  "role": "storyteller"
+}
+
+
+//login
+
+{
+  "email": "beast@example.com",
+  "password": "Test1234"
+}
+
+Key	Type	Value
+title	text	Evening at the Lake
+description	text	Still water and city lights
+lat	text	13.050
+lng	text	80.280
+emotionTag	text	peaceful
+media	file	(choose any image/audio)
+now token:
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTM3ZGJkYmNjOTZhMWU1ODY4NzhlMSIsInJvbGUiOiJzdG9yeXRlbGxlciIsImlhdCI6MTc2Mjg4NTE3OSwiZXhwIjoxNzYzNDg5OTc5fQ.-2GSBlu1IRNM5HMpFIQVpsCIQsuclG13rMIcmsN8Sg8
+
+IP: 192.168.226.18
+192.168.54.18
+
+google map api key
+
+AIzaSyCLpkYRqTnW0NXzeMrmQuIrJktzLvpDlLE
+
+C:\Users\thani\AppData\Local\Android\Sdk\platform-tools
+///adb setup
+C:\Users\thani\AppData\Local\Android\Sdk\platform-tools>adb devices
+List of devices attached
+ZSZLLZ4D7TVCPFL7        device
+
+
+C:\Users\thani\AppData\Local\Android\Sdk\platform-tools>adb reverse tcp:5000 tcp:5000
+5000
+🔥 If you want next upgrade (loading dialog, better UI, GPS autofill, story feed)
